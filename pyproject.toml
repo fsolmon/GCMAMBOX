@@ -18,8 +18,8 @@ dependencies = [
 [dependency-groups]
 dev = [
     "black>=25.11.0",
-    "ipython>=8.18.1",
-    "ruff>=0.17.3",
+    "ipython>=9.19.1",
+    "ruff>=0.17.6",
 ]
 
 
